@@ -8,5 +8,5 @@
 <p align="center">
 <img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" alt="Microsoft Word" />
   <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Microsoft PowerPoint" />
-    <img src="https://img.shields.io/badge/-%20-24292F?style=flat-square&logo=microsoftexcel&logoColor=217346" height="48" alt="Excel" />
+    <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="48" height="48" alt="Excel" />
   </p>
